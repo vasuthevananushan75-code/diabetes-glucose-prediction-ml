@@ -1,0 +1,51 @@
+{
+    "model_name": "Diabetes Glucose Prediction",
+    "algorithm": "Random Forest Regressor",
+    "training_samples": 13307,
+    "training_patients": 70,
+    "number_of_features": 27,
+    "features": [
+        "previous_glucose_1",
+        "previous_glucose_2",
+        "previous_glucose_3",
+        "minutes_since_previous_glucose",
+        "hour",
+        "day_of_week",
+        "month",
+        "regular_insulin_6h",
+        "nph_insulin_14h",
+        "ultralente_insulin_30h",
+        "meal_typical_6h",
+        "meal_more_6h",
+        "meal_less_6h",
+        "exercise_typical_6h",
+        "exercise_more_6h",
+        "exercise_less_6h",
+        "hypoglycemia_events_24h",
+        "special_events_24h",
+        "measurement_code_48",
+        "measurement_code_57",
+        "measurement_code_58",
+        "measurement_code_59",
+        "measurement_code_60",
+        "measurement_code_61",
+        "measurement_code_62",
+        "measurement_code_63",
+        "measurement_code_64"
+    ],
+    "best_parameters": {
+        "model__max_depth": null,
+        "model__max_features": 0.5,
+        "model__min_samples_leaf": 4,
+        "model__n_estimators": 100
+    },
+    "final_tuning_group_cv_mae": 59.08121077403265,
+    "nested_cv_estimated_performance": {
+        "MAE": 59.404860174094594,
+        "RMSE": 75.25988358333855,
+        "R2": 0.11829879331201754
+    },
+    "validation_method": "5-fold patient-wise nested cross-validation",
+    "external_validation": false,
+    "medical_use": false
+}

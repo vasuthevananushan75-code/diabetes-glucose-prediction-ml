@@ -1,0 +1,30 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Local datasets
+data/raw/
+data/processed/*.csv
+
+# Patient-level prediction outputs
+outputs/*_predictions.csv
+outputs/data_quality_review/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+data/

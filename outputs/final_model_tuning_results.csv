@@ -1,0 +1,5 @@
+params,mean_CV_MAE,std_CV_MAE,rank_test_score
+"{'model__max_depth': 8, 'model__max_features': 0.5, 'model__min_samples_leaf': 2, 'model__n_estimators': 100}",59.63850109478007,3.512515540972874,4
+"{'model__max_depth': 8, 'model__max_features': 0.5, 'model__min_samples_leaf': 4, 'model__n_estimators': 100}",59.59028207757966,3.537804755173052,3
+"{'model__max_depth': None, 'model__max_features': 0.5, 'model__min_samples_leaf': 2, 'model__n_estimators': 100}",59.277079930879964,3.773360986521774,2
+"{'model__max_depth': None, 'model__max_features': 0.5, 'model__min_samples_leaf': 4, 'model__n_estimators': 100}",59.08121077403265,3.681306606525065,1
